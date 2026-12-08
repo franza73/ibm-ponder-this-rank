@@ -23752,3 +23752,71 @@ November2026 Pedro Reves Mendes Dantas
 November2026 David F.H. Dunkley
 November2026 Sanandan Swaminathan
 November2026 Fakih Karademir
+https://research.ibm.com/blog/ponder-this-december-2026
+December2026 Matthew Newman
+December2026 Lazar Ilic
+December2026 Paul Lupascu
+December2026 Stéphane Higueret
+December2026 King Pig
+December2026 Alper Halbutogullari
+December2026 Samet Arslan
+December2026 Juergen Koehl
+December2026 Jean-françois Hermant
+December2026 Blaine Hill
+December2026 Ibrahim Zein
+December2026 Prashant Wankhede
+December2026 Nilay Patel
+December2026 Sanandan Swaminathan
+December2026 Guangxi Liu
+December2026 Andrew Bilinsky
+December2026 Aditya Bhoj
+December2026 Shouky Dan & Tamir Ganor
+December2026 Lorenz Reichel
+December2026 Daniel Branscombe
+December2026 Lucas Reymond
+December2026 Ruben Menendez
+December2026 Richard Gosiorovsky
+December2026 Nadir S.
+December2026 Daniel Chong Jyh Tar
+December2026 Rethna Pulikkoonattu
+December2026 Björn Richard Nerbe
+December2026 Karl D’Souza
+December2026 Aarnav Ravi
+December2026 John Tromp
+December2026 Steffen Wolf
+December2026 Alex Fleischer
+December2026 George Jiri Spitalsky
+December2026 Jackson La Vallee
+December2026 John Spurgeon
+December2026 Bo Ming Wen
+December2026 Ankit Chakraborty
+December2026 Amos Guler
+December2026 Jean-René Denoual
+December2026 Bert Dobbelaere
+December2026 Shirish Chinchalkar
+December2026 Gary M. Gerken
+December2026 Kang Jin Cho
+December2026 Carlos Alcoba Pinto
+December2026 Ahmet Yuksel
+December2026 Vladimir Volevich
+December2026 Dan Dima
+December2026 Daniel Siwecki
+December2026 Martin Thorne
+December2026 Joshua Reinford
+December2026 Ethan Fang
+December2026 Reda Kebbaj
+December2026 Carl Kugblenu
+December2026 Dieter Beckerle
+December2026 Paul Revenant
+December2026 Dominik Reichl
+December2026 Devom Brahmbhatt
+December2026 Sathi Gnaneswara Reddy
+December2026 Latchezar Christov
+December2026 Bertram Felgenhauer
+December2026 David Mariscal Fernández
+December2026 Resnina Tathyana
+December2026 Gyozo Nagy
+December2026 David F.H. Dunkley
+December2026 Murat Cem Yağcıoğlu
+December2026 Sujal
+December2026 Alok Menghrajani
