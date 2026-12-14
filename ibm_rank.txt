@@ -23752,6 +23752,13 @@ November2026 Pedro Reves Mendes Dantas
 November2026 David F.H. Dunkley
 November2026 Sanandan Swaminathan
 November2026 Fakih Karademir
+November2026 Victor Rasmussen
+November2026 Akash Dhar
+November2026 Li Li
+November2026 Lorenz Reichel
+November2026 Marco Bellocchi
+November2026 Alexander Bielik
+November2026 David Greer
 https://research.ibm.com/blog/ponder-this-december-2026
 December2026 Matthew Newman
 December2026 Lazar Ilic
@@ -23820,3 +23827,23 @@ December2026 David F.H. Dunkley
 December2026 Murat Cem Yağcıoğlu
 December2026 Sujal
 December2026 Alok Menghrajani
+December2026 José Eduardo Gaboardi de Carvalho
+December2026 Ramsey Wright
+December2026 Kai Guttmann
+December2026 Franciraldo Cavalcante
+December2026 Hakan Summakoğlu
+December2026 Akash Dhar
+December2026 Emin Ali Calyaka
+December2026 Lucas Barcelos
+December2026 Dytiun Bob
+December2026 Karl-Heinz Hofmann
+December2026 Rajesh Sathiyanarayanan
+December2026 Zidane Virani
+December2026 Changrui Yao
+December2026 Piotr Skierczyński
+December2026 Arihant Bansal
+December2026 Damao Li
+December2026 Zeel Patel
+December2026 Tarpan
+December2026 Hafiz Naveed Uddin
+December2026 Ananda Raidu
